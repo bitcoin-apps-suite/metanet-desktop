@@ -1,0 +1,305 @@
+/* Global styles to match bitcoin-apps-suite exactly */
+* {
+  box-sizing: border-box;
+}
+
+/* Bitcoin Apps Suite Theme */
+.bitcoin-apps-suite-theme,
+.bitcoin-apps-suite-theme * {
+  color: #FFFFFF !important;
+}
+
+.bitcoin-apps-suite-theme .MuiTypography-body2,
+.bitcoin-apps-suite-theme [class*="body2"] {
+  color: #9CA3AF !important;
+}
+
+.bitcoin-apps-suite-theme .MuiTypography-caption,
+.bitcoin-apps-suite-theme [class*="caption"] {
+  color: #6B7280 !important;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  background-color: #0F0F0F;
+  color: #FFFFFF;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Force dark theme on all elements */
+div, span, p, h1, h2, h3, h4, h5, h6, 
+button, input, textarea, select, label {
+  color: inherit !important;
+}
+
+/* Override any light backgrounds */
+.MuiPaper-root,
+.MuiCard-root,
+.MuiDialog-paper,
+.MuiMenu-paper,
+.MuiDrawer-paper,
+.MuiAppBar-root {
+  background-color: #1A1A1A !important;
+  border: 1px solid #2A2A2A !important;
+}
+
+/* Navigation and sidebar styling */
+nav, aside, .sidebar, .navigation {
+  background-color: #1A1A1A !important;
+  border-color: #2A2A2A !important;
+}
+
+/* Form controls */
+.MuiTextField-root .MuiOutlinedInput-root,
+.MuiSelect-root,
+.MuiFormControl-root {
+  background-color: #1A1A1A !important;
+}
+
+.MuiTextField-root .MuiOutlinedInput-notchedOutline {
+  border-color: #2A2A2A !important;
+}
+
+.MuiTextField-root .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #0094FF !important;
+}
+
+.MuiTextField-root .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #0094FF !important;
+}
+
+/* Buttons */
+.MuiButton-containedPrimary {
+  background: linear-gradient(135deg, #0094FF 0%, #0084e6 100%) !important;
+  color: #FFFFFF !important;
+  border: none !important;
+}
+
+.MuiButton-containedPrimary:hover {
+  background: linear-gradient(135deg, #0084e6 0%, #0074d6 100%) !important;
+}
+
+.MuiButton-outlined {
+  border-color: #2A2A2A !important;
+  color: #FFFFFF !important;
+}
+
+.MuiButton-outlined:hover {
+  border-color: #0094FF !important;
+  background-color: rgba(0, 148, 255, 0.1) !important;
+}
+
+/* Tables */
+.MuiTable-root {
+  background-color: #1A1A1A !important;
+}
+
+.MuiTableCell-root {
+  border-bottom: 1px solid #2A2A2A !important;
+  color: #FFFFFF !important;
+}
+
+.MuiTableHead-root .MuiTableCell-root {
+  background-color: #1A1A1A !important;
+  color: #9CA3AF !important;
+  font-weight: 600 !important;
+}
+
+/* Lists */
+.MuiList-root {
+  background-color: #1A1A1A !important;
+}
+
+.MuiListItem-root {
+  color: #FFFFFF !important;
+}
+
+.MuiListItem-root:hover {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Chips */
+.MuiChip-root {
+  background-color: #2A2A2A !important;
+  color: #FFFFFF !important;
+  border-radius: 6px !important;
+}
+
+.MuiChip-outlined {
+  border-color: #2A2A2A !important;
+  color: #9CA3AF !important;
+}
+
+.MuiChip-colorPrimary {
+  background-color: #0094FF !important;
+  color: #FFFFFF !important;
+}
+
+/* Icons */
+.MuiSvgIcon-root {
+  color: #9CA3AF !important;
+}
+
+.MuiIconButton-root {
+  color: #9CA3AF !important;
+}
+
+.MuiIconButton-root:hover {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+  color: #FFFFFF !important;
+}
+
+/* Typography overrides */
+.MuiTypography-root {
+  color: #FFFFFF !important;
+}
+
+.MuiTypography-body2 {
+  color: #9CA3AF !important;
+}
+
+.MuiTypography-caption {
+  color: #6B7280 !important;
+}
+
+/* Gradients for cards (matching bitcoin-apps-suite) */
+.gradient-card {
+  background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%) !important;
+  border: 1px solid rgba(0, 148, 255, 0.2) !important;
+}
+
+.gradient-card:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 25px rgba(0, 148, 255, 0.15) !important;
+  border-color: #0094FF !important;
+}
+
+/* Custom scrollbar for all elements */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1A1A1A;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3A3A3A;
+  border-radius: 6px;
+  border: 2px solid #1A1A1A;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4A4A4A;
+}
+
+/* Selection styling */
+::selection {
+  background: #0094FF;
+  color: white;
+}
+
+/* Focus styles */
+.focus-outline:focus,
+button:focus,
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid #0094FF !important;
+  outline-offset: 2px !important;
+}
+
+/* Animation for hover effects */
+@keyframes scaleUp {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.05);
+  }
+}
+
+.hover-scale:hover {
+  animation: scaleUp 0.2s ease-in-out forwards;
+}
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+/* Force dark mode on any remaining light elements */
+input, textarea, select {
+  background-color: #1A1A1A !important;
+  color: #FFFFFF !important;
+  border: 1px solid #2A2A2A !important;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #0094FF !important;
+}
+
+/* Menu and dropdown styling */
+.MuiMenu-paper,
+.MuiPopover-paper {
+  background-color: #1A1A1A !important;
+  border: 1px solid #2A2A2A !important;
+  border-radius: 8px !important;
+}
+
+.MuiMenuItem-root {
+  color: #FFFFFF !important;
+}
+
+.MuiMenuItem-root:hover {
+  background-color: rgba(0, 148, 255, 0.1) !important;
+}
+
+.MuiMenuItem-root.Mui-selected {
+  background-color: rgba(0, 148, 255, 0.2) !important;
+}
+
+/* Ensure all text is visible */
+span, p, div, h1, h2, h3, h4, h5, h6, label {
+  color: #FFFFFF !important;
+}
+
+.MuiFormLabel-root {
+  color: #9CA3AF !important;
+}
+
+.MuiFormLabel-root.Mui-focused {
+  color: #0094FF !important;
+}
+
+/* Toast notifications */
+.Toastify__toast {
+  background-color: #1A1A1A !important;
+  color: #FFFFFF !important;
+  border: 1px solid #2A2A2A !important;
+}
+
+.Toastify__toast--success {
+  background-color: #1A1A1A !important;
+  border-left: 4px solid #10B981 !important;
+}
+
+.Toastify__toast--error {
+  background-color: #1A1A1A !important;
+  border-left: 4px solid #EF4444 !important;
+}
+
+.Toastify__toast--warning {
+  background-color: #1A1A1A !important;
+  border-left: 4px solid #F59E0B !important;
+}
+
+.Toastify__toast--info {
+  background-color: #1A1A1A !important;
+  border-left: 4px solid #0094FF !important;
+}

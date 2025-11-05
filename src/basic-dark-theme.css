@@ -1,0 +1,52 @@
+/* Basic dark theme styling for BSV Desktop - bitcoin-apps-suite look */
+
+/* Override any remaining light backgrounds */
+.MuiPaper-root,
+.MuiCard-root,
+.MuiDialog-paper,
+.MuiMenu-paper,
+.MuiDrawer-paper {
+  background-color: #1A1A1A !important;
+  color: #FFFFFF !important;
+}
+
+/* Make sure text is visible */
+.MuiTypography-root {
+  color: #FFFFFF !important;
+}
+
+.MuiTypography-body2 {
+  color: #9CA3AF !important;
+}
+
+/* Style buttons */
+.MuiButton-containedPrimary {
+  background-color: #0094FF !important;
+}
+
+.MuiButton-containedPrimary:hover {
+  background-color: #0084e6 !important;
+}
+
+/* Style input fields */
+.MuiTextField-root .MuiOutlinedInput-root {
+  background-color: #1A1A1A !important;
+}
+
+.MuiTextField-root .MuiOutlinedInput-notchedOutline {
+  border-color: #2A2A2A !important;
+}
+
+.MuiTextField-root .MuiInputBase-input {
+  color: #FFFFFF !important;
+}
+
+/* Navigation/sidebar styling */
+nav, aside {
+  background-color: #1A1A1A !important;
+}
+
+/* Icons */
+.MuiSvgIcon-root {
+  color: #9CA3AF !important;
+}

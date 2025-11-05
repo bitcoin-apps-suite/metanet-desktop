@@ -23,3 +23,15 @@ dist-ssr
 *.sln
 *.sw?
 /.windsurfrules
+
+# Screenshots and images
+Screenshot*.png
+Screenshot*.jpg
+Screenshot*.jpeg
+*.screenshot.png
+*.screenshot.jpg
+*.screenshot.jpeg
+/screenshots/
+/docs/images/
+screen-*.png
+screen-*.jpg

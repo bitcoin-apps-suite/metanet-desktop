@@ -37,4 +37,7 @@ export default defineConfig(async () => ({
     extensions: [".mjs", ".js", ".ts", ".jsx", ".tsx", ".json"],
     preserveSymlinks: true
   },
+  optimizeDeps: {
+    include: ["@bsv/brc100-ui-react-components"]
+  },
 }));
